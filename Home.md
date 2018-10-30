@@ -19,6 +19,4 @@ Rules:
 
 Arduino, two pushbuttons, nine led's, and their respectives resitences is all we have needed to create this project. 
 
-We have created a sandwich with two coasters, and a pusbutton among them, that works as a crono when the pushbutton is not pressed.
-
-We also used another pushbutton to do a "reset" (led's swept and resettle the counter (currenTime,totalTime) to 0.
+We have created a sandwich with two coasters, and a pusbutton among them, that works as a crono when the pushbutton is not pressed.We also used another pushbutton to do a "reset" (led's swept and resettle the counter (currenTime,totalTime) to 0.
