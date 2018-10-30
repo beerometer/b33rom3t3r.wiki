@@ -1,4 +1,4 @@
-BEEROMETER
+# BEEROMETER
 A funny and fast way to drink! 
 Rules:
 (fill your cup with beer)
